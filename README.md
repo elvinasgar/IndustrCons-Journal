@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# IndustrCons Journal
 
-## Getting Started
+Knowledge. Research. Innovation.
 
-First, run the development server:
+Frontend for an independent digital engineering publication. Built with Next.js (App Router), TypeScript and Tailwind CSS. No backend is required to run it.
+
+## Run locally
+
+Requires Node.js 20 or newer.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build a static site
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+The output is in the `out/` folder. Upload that folder to any static host (Netlify, Vercel, GitHub Pages).
 
-To learn more about Next.js, take a look at the following resources:
+## Project structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `src/app/` — pages (App Router)
+- `src/components/` — shared components
+- `src/lib/content.ts` — sample content (articles, issues, categories, authors)
+- `src/app/globals.css` — design tokens (colours, fonts, grid texture)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Placeholders
 
-## Deploy on Vercel
+Names, affiliations, ISSN, deadlines, contact details and legal text are marked `[placeholder]`. Replace them with real information before publishing.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Not yet connected
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Submission form (demo only, nothing is sent)
+- Newsletter subscription (demo only)
+- Full-issue PDFs
+- MDX article pipeline (sample text is used)
