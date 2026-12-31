@@ -1,0 +1,38 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1qbqaamp7f9yk.js"
+4:"/_next/static/chunks/24zu3gca46fwd.js"
+5:"/_next/static/chunks/1v-p9u8486oz2.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/_next/static/chunks/428m4s9z5diut.js"
+f:I[22016,["$3","$4","$5","$e"],""]
+10:I[5014,["$3","$4","$5","$e"],"default"]
+18:"ViewportBoundary"
+19:I[97367,["$3","$4","$5"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$3","$4","$5"],"$1a"]
+1c:"$Sreact.suspense"
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"print:text-black","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"ScholarlyArticle\",\"headline\":\"Digital Twins for Predictive Maintenance in Industrial Plants\",\"author\":{\"@type\":\"Person\",\"name\":\"[Author Name]\"},\"datePublished\":\"2027-01-01\",\"description\":\"Field data from three process plants is used to evaluate how simulation-linked sensor models reduce unplanned downtime.\",\"keywords\":\"Digital Engineering\"}"}}],["$","header",null,{"className":"border-b border-rule px-5 pb-16 pt-16 md:px-10 md:pt-24","children":["$","div",null,{"className":"mx-auto max-w-[1100px]","children":[["$","$Lf",null,{"href":"/articles","className":"inline-flex items-center gap-2 font-mono text-[0.72rem] uppercase tracking-[0.16em] text-muted hover:text-accent","children":[["$","$L10",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"h-4 w-4"}]," Articles"]}],["$","p",null,{"className":"mt-10 font-mono text-[0.72rem] uppercase tracking-[0.18em] text-accent","children":["Digital Engineering"," · ","Vol. 1 · Issue 1"]}],["$","h1",null,{"className":"display-tight mt-6 font-display text-[clamp(2.6rem,6.5vw,5.8rem)] font-black","children":"Digital Twins for Predictive Maintenance in Industrial Plants"}],["$","dl",null,{"className":"mt-12 grid gap-6 font-mono text-[0.72rem] uppercase tracking-[0.14em] text-muted sm:grid-cols-4","children":[["$","div",null,{"children":[["$","dt",null,{"children":"Author"}],["$","dd",null,{"className":"mt-2 font-sans text-base normal-case tracking-normal text-ink","children":"[Author Name]"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Affiliation"}],["$","dd",null,{"className":"mt-2 font-sans text-base normal-case tracking-normal text-ink","children":"[Company — placeholder]"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"className":"mt-2 font-sans text-base normal-case tracking-normal text-ink","children":"2027-01-01"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Reading time"}],["$","dd",null,{"className":"mt-2 font-sans text-base normal-case tracking-normal text-ink","children":[14," min"]}]]}]]}]]}]}],["$","div",null,{"className":"mx-auto grid max-w-[1100px] gap-12 px-5 py-20 md:px-10 lg:grid-cols-[1fr_200px]","children":[["$","div",null,{"children":[["$","section",null,{"className":"mb-16 border-l-4 border-accent pl-6","children":[["$","h2",null,{"className":"font-mono text-[0.72rem] uppercase tracking-[0.18em] text-muted","children":"Abstract"}],["$","p",null,{"className":"mt-4 font-display text-2xl leading-snug","children":"Field data from three process plants is used to evaluate how simulation-linked sensor models reduce unplanned downtime."}]]}],["$","div",null,{"className":"mx-auto max-w-2xl space-y-6 text-[1.08rem] leading-[1.75] text-ink/85 [&_h2]:mt-14 [&_h2]:font-display [&_h2]:text-3xl [&_h2]:font-bold [&_h2]:tracking-[-0.02em] [&_h2]:text-ink [&_h3]:mt-10 [&_h3]:font-display [&_h3]:text-xl [&_h3]:font-bold [&_ul]:list-disc [&_ul]:pl-6 [&_a]:text-cobalt [&_a]:underline","children":[["$","p","0",{"children":"This is sample body text. It will be replaced by the article’s MDX content once the publishing pipeline is connected."}],["$","p","1",{"children":"Full references, figures and tables are rendered from the article’s own file, so each published article gets its own permanent layout without a bespoke page."}]]}],["$","section",null,{"className":"mx-auto mt-16 max-w-2xl border-t border-rule pt-8","children":["$L11","$L12"]}]]}],"$L13"]}],"$L14"]}],["$L15"],"$L16"]}],"p":"$@17","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"digital-twins-plant-maintenance","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"articles","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Digital Twins for Predictive Maintenance in Industrial Plants · IndustrCons Journal"}],["$","meta","1",{"name":"description","content":"Field data from three process plants is used to evaluate how simulation-linked sensor models reduce unplanned downtime."}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$a"}},"u":"$@1e","b":"IclvZwUT8sBdmoXVvhLAM"}
+1f:I[23150,["$3","$4","$5","$e"],"ShareButtons"]
+20:I[6645,["$3","$4","$5","$e"],"PrintButton"]
+21:I[97367,["$3","$4","$5"],"OutletBoundary"]
+11:["$","h2",null,{"className":"font-mono text-[0.72rem] uppercase tracking-[0.18em] text-muted","children":"References"}]
+12:["$","p",null,{"className":"mt-4 text-sm text-muted","children":"[References will appear here from the article file.]"}]
+13:["$","aside",null,{"className":"space-y-8 print:hidden lg:sticky lg:top-28 lg:self-start","children":[["$","$L1f",null,{"title":"Digital Twins for Predictive Maintenance in Industrial Plants"}],["$","$L20",null,{}]]}]
+14:["$","nav",null,{"className":"border-t border-rule px-5 py-12 md:px-10 print:hidden","aria-label":"More articles","children":[["$","p",null,{"className":"font-mono text-[0.72rem] uppercase tracking-[0.18em] text-muted","children":"More in this issue"}],["$","ul",null,{"className":"mt-6 flex flex-col gap-4","children":[["$","li","modular-timber-high-rise-lifecycle",{"children":["$","$Lf",null,{"href":"/articles/modular-timber-high-rise-lifecycle","className":"font-display text-2xl font-bold hover:text-accent","children":"Modular Timber in High-Rise Construction: A Lifecycle Comparison"}]}],["$","li","load-path-retrofit-heritage",{"children":["$","$Lf",null,{"href":"/articles/load-path-retrofit-heritage","className":"font-display text-2xl font-bold hover:text-accent","children":"Load-Path Retrofits in Unreinforced Masonry Heritage Buildings"}]}],["$","li","site-logistics-just-in-sequence",{"children":["$","$Lf",null,{"href":"/articles/site-logistics-just-in-sequence","className":"font-display text-2xl font-bold hover:text-accent","children":"Just-in-Sequence Logistics on Constrained Urban Sites"}]}]]}]]}]
+15:["$","script","script-0",{"src":"/_next/static/chunks/428m4s9z5diut.js","async":true}]
+16:["$","$L21",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]
+1e:true
+a:300
+22:null
+a:C
+c:"$undefined"
+8:"$undefined"
+1d:"$undefined"
+17:"$undefined"
