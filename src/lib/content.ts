@@ -96,3 +96,31 @@ export const callForPapers = {
   deadline: "[Submission deadline — placeholder]",
   next: "Vol. 1 · Issue 2",
 };
+
+export const issues = [
+  {
+    id: "1",
+    volume: 1,
+    issue: 1,
+    title: "Foundations of the Built Environment",
+    publishedAt: "[Publication date — placeholder]",
+    editorial: currentIssue.editorial,
+  },
+];
+
+export function getArticle(slug: string) {
+  return articles.find((a) => a.slug === slug);
+}
+
+export function getCategory(slug: string) {
+  return categories.find((c) => c.slug === slug);
+}
+
+/** Placeholder body until the MDX pipeline is in place. */
+export function placeholderBody(a: Article): string[] {
+  return [
+    a.abstract,
+    "This is sample body text. It will be replaced by the article’s MDX content once the publishing pipeline is connected.",
+    "Full references, figures and tables are rendered from the article’s own file, so each published article gets its own permanent layout without a bespoke page.",
+  ];
+}
