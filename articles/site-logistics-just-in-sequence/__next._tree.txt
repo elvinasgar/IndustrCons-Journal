@@ -3,4 +3,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"site-logistics-just-in-sequence","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"articles","h":64,"c":"$Q2"}]]
-0:{"b":"yKPyVhRGhLEnH9RCOKXdB","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"x4_4J-DwKo1haATRCqi_y","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
